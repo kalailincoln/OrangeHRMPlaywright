@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5247","user Login Test @master @sanity @regression","chromium","2026-03-21","passed","2026-03-21","","LoginTest.spec.ts","",""
+"","8407","user registration test","chromium","2026-03-20","passed","2026-03-20","","AccountRegistration.spec.ts","",""
+"","5319","user Login Test","chromium","2026-03-21","passed","2026-03-21","","LoginTest.spec.ts","",""
